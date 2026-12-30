@@ -33,18 +33,18 @@
 | cue__zuizui_zukkorobashi | #0032（9.40 秒） | 「ん」の後に休符を追加（USTに R、LABに pau） |
 | felice__momiji | #0075（55.74 秒） | 「れ」の後に休符を追加（USTに R、LABに pau） |
 | hiwawa__koinobori | #0051（32.61 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0005（2.67 秒） | 「す」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0016（4.58 秒） | 「の」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0020（5.52 秒） | 「で」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0025（6.44 秒） | 「ん」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0030（7.42 秒） | 「お」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0077（23.20 秒） | 歌詞を お → ・お（USTとLAB） |
-| iroha_su__alps_ichimanjaku | #0082（24.25 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
+| iroha_su__alps_ichimanjaku | #0005（2.80 秒） | 歌詞を い → ・い（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0015（4.70 秒） | 歌詞を う → ・う（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0018（5.62 秒） | 歌詞を あ → ・あ（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0022（6.57 秒） | 歌詞を お → ・お（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0026（7.48 秒） | 歌詞を お → ・お（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0072（23.20 秒） | 歌詞を お → ・お（USTとLAB） |
+| iroha_su__alps_ichimanjaku | #0077（24.35 秒） | 歌詞を え → ・え（USTとLAB） |
 | iroha_su__hato | 曲全体 | USTの音の高さを -1 半音 |
-| iroha_su__hato | #0055（29.30 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
-| ItoTakamine__furusato | #0053（31.41 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
-| itsuri__furusato | #0134（105.66 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
-| itsuri__furusato | #0157（曲の最後） | USTに休符 R を追加（LABには元からある） |
+| iroha_su__hato | #0055（29.39 秒） | 歌詞を う → ・う（USTとLAB） |
+| ItoTakamine__furusato | #0053（31.50 秒） | 歌詞を い → ・い（USTとLAB） |
+| itsuri__furusato | #0134（105.73 秒） | 歌詞を あ → ・あ（USTとLAB） |
+| itsuri__furusato | #0156（曲の最後） | USTに休符 R を追加（LABには元からある） |
 | itsuri__momotarou | #0108（42.78 秒） | 「て」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__momotarou | #0114（曲の最後） | USTに休符 R を追加（LABには元からある） |
 | jun__furusato | 曲全体 | USTの音の高さを -12 半音 |
@@ -53,9 +53,9 @@
 | jun__momiji | 曲全体 | USTの音の高さを -12 半音 |
 | kappry__warewauminoko | #0159（96.48 秒） | 「じ」の後に促音を追加（USTに っ、LABに cl） |
 | kappry__warewauminoko | #0161（96.94 秒） | 「き」の後に促音を追加（USTに っ、LABに cl） |
-| Kusanagi_R__akatonbo | #0010（8.91 秒） | 「の」の後に休符を追加（USTに R、LABに pau） |
-| MIZKI__koinobori | #0023（12.43 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
-| MIZKI__koinobori | #0052（24.78 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
+| Kusanagi_R__akatonbo | #0010（9.06 秒） | 歌詞を あ → ’あ（USTとLAB） |
+| MIZKI__koinobori | #0023（12.52 秒） | 歌詞を お → ・お（USTとLAB） |
+| MIZKI__koinobori | #0051（24.78 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
 | MIZKI__momiji | #0073（41.31 秒） | 「な」の後に促音を追加（USTに っ、LABに cl） |
 | ofutonp__nakayoshi_komichi | 曲全体 | USTの音の高さを -12 半音 |
 | ofutonp__zuizuizukkorobashi | #0047 | 歌詞を み → ず（USTとLAB） |
