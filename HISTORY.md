@@ -17,7 +17,7 @@
 | :-- | :-- | :-- |
 | 全109曲 | LABの境界 | 録音の音の変わり目に合わせた |
 | 全109曲 | LABの母音から休符への境界 | 声の終わりの約20 ms後にそろえた（語尾の息は休符に含める） |
-| 全109曲 | LABの破裂音の前の無音 | 次の子音に含めた |
+| 全109曲 | LABの破裂音と z, j の前の無音 | 次の子音に含めた |
 | ATSUYA__furusato | 曲全体 | USTの音の高さを -1 半音 |
 | ATSUYA__furusato | #0009 | 歌詞を に → の（USTとLAB） |
 | ATSUYA__hotaruno_hikari | #0017 | 歌詞を う → ふ（USTとLAB） |
@@ -36,9 +36,11 @@
 | iroha_su__alps_ichimanjaku | #0016（4.58 秒） | 「の」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__alps_ichimanjaku | #0020（5.52 秒） | 「で」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__alps_ichimanjaku | #0025（6.44 秒） | 「ん」の後に休符を追加（USTに R、LABに pau） |
-| iroha_su__alps_ichimanjaku | #0081（24.25 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
+| iroha_su__alps_ichimanjaku | #0030（7.42 秒） | 「お」の後に休符を追加（USTに R、LABに pau） |
+| iroha_su__alps_ichimanjaku | #0082（24.25 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__hato | 曲全体 | USTの音の高さを -1 半音 |
 | iroha_su__hato | #0055（29.30 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
+| ItoTakamine__furusato | #0053（31.41 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__furusato | #0134（105.66 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__furusato | #0157（曲の最後） | USTに休符 R を追加（LABには元からある） |
 | itsuri__momotarou | #0108（42.78 秒） | 「て」の後に休符を追加（USTに R、LABに pau） |
@@ -49,6 +51,7 @@
 | jun__momiji | 曲全体 | USTの音の高さを -12 半音 |
 | kappry__warewauminoko | #0159（96.48 秒） | 「じ」の後に促音を追加（USTに っ、LABに cl） |
 | kappry__warewauminoko | #0161（96.94 秒） | 「き」の後に促音を追加（USTに っ、LABに cl） |
+| Kusanagi_R__akatonbo | #0010（8.91 秒） | 「の」の後に休符を追加（USTに R、LABに pau） |
 | MIZKI__koinobori | #0023（12.43 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
 | MIZKI__koinobori | #0052（24.78 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
 | MIZKI__momiji | #0073（41.31 秒） | 「な」の後に促音を追加（USTに っ、LABに cl） |
