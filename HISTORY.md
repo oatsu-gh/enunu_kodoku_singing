@@ -26,6 +26,7 @@
 | bindume__ou_no_kousin | 曲全体 | USTの音の高さを -12 半音 |
 | bindume__ou_no_kousin | #0079 | 歌詞を ち → と（USTとLAB） |
 | bindume__ou_no_kousin | #0099 | USTの音の高さを 57 → 58（曲全体の修正のあとの値） |
+| cue__muramatsuri | #0021（9.53 秒） | 歌詞を お → ・お（USTとLAB） |
 | cue__mushino_koe | #0075（27.58 秒） | 「い」の後に休符を追加（USTに R、LABに pau） |
 | cue__mushino_koe | #0118（45.54 秒） | 「い」の後に休符を追加（USTに R、LABに pau） |
 | cue__mushino_koe | #0158（60.56 秒） | 「い」の後に休符を追加（USTに R、LABに pau） |
@@ -37,6 +38,7 @@
 | iroha_su__alps_ichimanjaku | #0020（5.52 秒） | 「で」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__alps_ichimanjaku | #0025（6.44 秒） | 「ん」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__alps_ichimanjaku | #0030（7.42 秒） | 「お」の後に休符を追加（USTに R、LABに pau） |
+| iroha_su__alps_ichimanjaku | #0077（23.20 秒） | 歌詞を お → ・お（USTとLAB） |
 | iroha_su__alps_ichimanjaku | #0082（24.25 秒） | 「に」の後に休符を追加（USTに R、LABに pau） |
 | iroha_su__hato | 曲全体 | USTの音の高さを -1 半音 |
 | iroha_su__hato | #0055（29.30 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
