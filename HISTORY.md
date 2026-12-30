@@ -41,7 +41,8 @@
 | iroha_su__hato | #0055（29.30 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__furusato | #0134（105.66 秒） | 「わ」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__furusato | #0157（曲の最後） | USTに休符 R を追加（LABには元からある） |
-| itsuri__momotarou | #0113（曲の最後） | USTに休符 R を追加（LABには元からある） |
+| itsuri__momotarou | #0108（42.78 秒） | 「て」の後に休符を追加（USTに R、LABに pau） |
+| itsuri__momotarou | #0114（曲の最後） | USTに休符 R を追加（LABには元からある） |
 | jun__furusato | 曲全体 | USTの音の高さを -12 半音 |
 | jun__harugakita | 曲全体 | USTの音の高さを -12 半音 |
 | jun__hotarunohikari | #0126 | 歌詞を あ → な（USTとLAB） |
