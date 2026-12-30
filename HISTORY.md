@@ -41,10 +41,13 @@
 | iroha_su__alps_ichimanjaku | #0072（23.20 秒） | 歌詞を お → ・お（USTとLAB） |
 | iroha_su__alps_ichimanjaku | #0077（24.35 秒） | 歌詞を え → ・え（USTとLAB） |
 | iroha_su__hato | 曲全体 | USTの音の高さを -1 半音 |
+| iroha_su__hato | #0018（11.11 秒） | 歌詞を い → ・い（USTとLAB） |
 | iroha_su__hato | #0055（29.39 秒） | 歌詞を う → ・う（USTとLAB） |
+| ItoTakamine__furusato | #0004（4.47 秒） | 歌詞を お → ・お（USTとLAB） |
 | ItoTakamine__furusato | #0053（31.50 秒） | 歌詞を い → ・い（USTとLAB） |
 | itsuri__furusato | #0134（105.73 秒） | 歌詞を あ → ・あ（USTとLAB） |
 | itsuri__furusato | #0156（曲の最後） | USTに休符 R を追加（LABには元からある） |
+| itsuri__momotarou | #0082（34.27 秒） | 歌詞を い → ・い（USTとLAB） |
 | itsuri__momotarou | #0108（42.78 秒） | 「て」の後に休符を追加（USTに R、LABに pau） |
 | itsuri__momotarou | #0114（曲の最後） | USTに休符 R を追加（LABには元からある） |
 | jun__furusato | 曲全体 | USTの音の高さを -12 半音 |
